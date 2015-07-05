@@ -1,3 +1,3 @@
-Welcome to the SublimeWebInspector wiki!
+[Troubleshooting](Troubleshooting)
 
 [Development Notes](Development-Notes)
