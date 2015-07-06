@@ -1,0 +1,3 @@
+## Can't toggle breakpoint
+Do "Web Inspector>Show File Mapping". Do you see a successful mapping between the source file and the URL? If not, make sure you have opened a sublime project, or folder. Mappings are created by matching paths returned by "sublime.active_window().folders()" against paths returned by the browser. 
+The easiest way to fix this is to do "File>Open Folder" in Sublime, and then opening the source file from that view. Then start debugging and toggle the breakpoint.
